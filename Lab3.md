@@ -2,19 +2,19 @@
 
 ## TASK1-Linear Regression
 ### Code
-[[]]
+[[https://github.com/sudheesha93/Python_LabAssignments/blob/master/Lab3/Documentation/linreg_code.JPG]]
 ### Output
 [[https://github.com/sudheesha93/Python_LabAssignments/blob/master/Lab3/Documentation/1.JPG]]
 
 ## TASK2-KMean Clustering
 ### Code
-[[]]
+[[https://github.com/sudheesha93/Python_LabAssignments/blob/master/Lab3/Documentation/kmeans_code.JPG]]
 ### Output
 [[https://github.com/sudheesha93/Python_LabAssignments/blob/master/Lab3/Documentation/Kmeans.JPG]]
 
 ## TASK3-SVM Classification(Linear Kernel & RBF Kernel)
 ### Code
-[[]]
+[[https://github.com/sudheesha93/Python_LabAssignments/blob/master/Lab3/Documentation/kernel_code.JPG]]
 ### Output
 [[https://github.com/sudheesha93/Python_LabAssignments/blob/master/Lab3/Documentation/Kernel.JPG]]
 
