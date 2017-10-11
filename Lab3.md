@@ -24,6 +24,8 @@
 [[https://github.com/sudheesha93/Python_LabAssignments/blob/master/Lab3/Documentation/leemitization.JPG]]
 ### POS Tag
 [[https://github.com/sudheesha93/Python_LabAssignments/blob/master/Lab3/Documentation/postag.JPG]]
+### Removing verbs by using POS
+[[https://github.com/sudheesha93/Python_LabAssignments/blob/master/Lab3/Documentation/verb_code.JPG]]
 ### Frequency count
 [[https://github.com/sudheesha93/Python_LabAssignments/blob/master/Lab3/Documentation/wordcount.JPG]]
 ### Top 5 words
